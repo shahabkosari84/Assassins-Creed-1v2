@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="روایتی تاریک از نخستین پیمان برادری؛ وب‌سایت طرفداری Assassin's Creed I">
+  <title>ASSASSIN'S CREED I — The First Blade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Cinzel:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">A</div>
+    <div class="preloader-line"><span></span></div>
+    <p>هیچ‌چیز حقیقت ندارد...</p>
+  </div>
+
+  <div class="intro" id="intro" aria-label="ورود به دنیای اساسینز کرید">
+    <div class="intro-bg"></div>
+    <div class="intro-content">
+      <span class="eyebrow">THE BEGINNING OF A LEGEND</span>
+      <img src="assassins-creed-logo.png" alt="Assassin's Creed" class="intro-logo">
+      <p>یک تیغه. یک پیمان. هزاران راز.</p>
+      <button class="enter-btn" id="enterBtn"><span>ورود به قلمرو اساسین‌ها</span><b>✦</b></button>
+      <small>برای ورود کلیک کن</small>
+    </div>
+    <div class="intro-bottom">UBISOFT · 2007 · THE FIRST CREED</div>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#home" aria-label="بازگشت به ابتدا"><span class="brand-symbol">A</span><span>THE FIRST<br><b>CREED</b></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو"><i></i><i></i></button>
+    <nav class="nav" id="nav">
+      <a href="#story">داستان</a><a href="#altair">آلتایر</a><a href="#world">جهان بازی</a><a href="#creed">اصول عقیده</a><a href="#legacy">میراث</a>
+    </nav>
+    <a class="top-cta" href="#story">شروع سفر <span>↙</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" data-parallax><img src="leap.png" alt="آلتایر در حال پرش از میان سازه‌های اورشلیم"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <div class="hero-kicker"><span></span> ۱۱۹۱ میلادی · سرزمین مقدس</div>
+        <h1>در سایه‌ها<br><em>متولد شو.</em></h1>
+        <p>پیش از آن‌که افسانه‌ای شکل بگیرد، مردی باید بهای غرورش را می‌پرداخت. به آغاز بازگرد؛ جایی که نخستین تیغه، مسیر تاریخ را تغییر داد.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#story">کشف داستان <b>↙</b></a>
+          <a class="text-btn" href="#world">گشت‌وگذار در جهان <span>＋</span></a>
+        </div>
+        <div class="hero-meta"><span>01 / 09</span><i></i><span>THE FIRST BLADE</span></div>
+      </div>
+      <div class="hero-side">NOTHING IS TRUE · EVERYTHING IS PERMITTED</div>
+      <div class="scroll-cue"><span></span> اسکرول کن</div>
+      <div class="hero-cross">✣</div>
+    </section>
+
+    <section class="quote-strip">
+      <span class="quote-mark">“</span>
+      <p>هیچ‌چیز حقیقت ندارد؛ همه‌چیز مجاز است.</p>
+      <span class="quote-en">THE CREED</span>
+    </section>
+
+    <section class="story section-pad" id="story">
+      <div class="section-index reveal">01 <span> / THE STORY</span></div>
+      <div class="story-grid">
+        <div class="story-copy reveal">
+          <span class="eyebrow">A WORLD ON THE EDGE OF CHAOS</span>
+          <h2>جنگی پنهان،<br><em>در دل جنگی مقدس</em></h2>
+          <p>سال ۱۱۹۱ میلادی است. جنگ صلیبی سوم سرزمین مقدس را به میدان نبردی بی‌پایان تبدیل کرده؛ پادشاهان برای قدرت می‌جنگند، ارتش‌ها شهرها را در هم می‌کوبند و مردم عادی میان ترس و امید روزگار می‌گذرانند. اما پشت پرده‌ی این آشوب، نبردی قدیمی‌تر جریان دارد؛ نبردی میان دو اندیشه درباره‌ی آزادی و کنترل.</p>
+          <p>در یک سو محفل حشاشین قرار دارد؛ گروهی مخفی که باور دارد انسان باید آزادانه انتخاب کند. در سوی دیگر شوالیه‌های معبد ایستاده‌اند؛ کسانی که صلح را در نظمی مطلق و کنترل‌شده می‌جویند. هر دو ادعای نجات بشریت را دارند، اما راهشان از خون و راز می‌گذرد.</p>
+          <p>در مرکز این طوفان، آلتایر ابن‌لااحد قرار گرفته؛ اساسینی مغرور، سریع و مرگبار که پس از شکستی سنگین، جایگاه و سلاح‌هایش را از دست می‌دهد. او باید از پایین‌ترین نقطه دوباره آغاز کند، هدف‌هایش را یکی‌یکی شکار کند و معنای واقعی عقیده را بفهمد.</p>
+          <div class="story-note"><span>✦</span><div><b>یک سفر برای بازپس‌گیری افتخار</b><small>از غرور و سقوط تا شناخت حقیقت؛ مسیر آلتایر فقط مجموعه‌ای از ترورها نیست.</small></div></div>
+        </div>
+        <div class="story-visual reveal">
+          <img src="damascus.png" alt="آلتایر در خیابان‌های شهر تاریخی">
+          <div class="visual-caption"><b>THE HOLY LAND</b><span>سرزمین مقدس، ۱۱۹۱</span></div>
+          <div class="visual-outline"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="altair-section" id="altair">
+      <div class="altair-bg"></div>
+      <div class="altair-inner">
+        <div class="altair-art reveal"><img src="altaïr.png" alt="تصویر تمام‌قد آلتایر ابن‌لااحد"></div>
+        <div class="altair-copy reveal">
+          <span class="eyebrow">MASTER ASSASSIN · 1165—?</span>
+          <h2>آلتایر<br><em>ابن‌لااحد</em></h2>
+          <div class="red-rule"></div>
+          <p>نامش در زمزمه‌های شهرها می‌پیچد؛ حضوری که دیده نمی‌شود، اما اثرش باقی می‌ماند. آلتایر از کودکی در میان اساسین‌ها پرورش یافته و مهارتش در پارکور، شمشیرزنی و مخفی‌کاری زبانزد است. با این حال، بزرگ‌ترین دشمن او در آغاز داستان، نه شوالیه‌های معبد، بلکه غرور خودش است.</p>
+          <div class="stats">
+            <div><b>۱۱۶۵</b><span>سال تولد</span></div><div><b>۳</b><span>شهر بزرگ</span></div><div><b>۹</b><span>هدف اصلی</span></div>
+          </div>
+          <a href="#creed" class="line-link">شناخت مسیر یک اساسین <span>↙</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="world section-pad" id="world">
+      <div class="section-head reveal">
+        <div><div class="section-index">02 <span> / THE WORLD</span></div><span class="eyebrow">THREE CITIES · ONE HIDDEN WAR</span><h2>شهرهایی که <em>نفس می‌کشند</em></h2></div>
+        <p>از بازارهای شلوغ تا بام‌های خاموش؛ جهان بازی را از چشم مردی ببین که هیچ دیواری نمی‌تواند متوقفش کند.</p>
+      </div>
+      <div class="city-grid">
+        <article class="city-card city-large reveal"><img src="rooftops.png" alt="نمایی از بام‌های شهر"><div class="city-overlay"></div><div class="city-info"><span>01 / THE HOLY CITY</span><h3>اورشلیم</h3><p>شهری مقدس، پر از تضاد، ایمان و راز.</p></div><b class="city-number">01</b></article>
+        <article class="city-card reveal"><img src="damascus.png" alt="خیابان‌های دمشق"><div class="city-overlay"></div><div class="city-info"><span>02 / THE TRADE CITY</span><h3>دمشق</h3><p>بازارهای پرهیاهو و کوچه‌های تو در تو.</p></div><b class="city-number">02</b></article>
+        <article class="city-card reveal"><img src="city-rooftop.png" alt="دژها و بام‌های شهر"><div class="city-overlay"></div><div class="city-info"><span>03 / THE PORT CITY</span><h3>عکا</h3><p>بندری جنگ‌زده زیر سایه‌ی صلیبیون.</p></div><b class="city-number">03</b></article>
+      </div>
+    </section>
+
+    <section class="gameplay">
+      <div class="gameplay-image"><img src="combat.png" alt="درگیری آلتایر با نگهبانان"></div>
+      <div class="gameplay-content reveal">
+        <span class="eyebrow">MOVE LIKE A SHADOW</span>
+        <h2>هنرِ ناپدید<br><em>شدن در جمعیت</em></h2>
+        <p>روی دیوارها بدو، از برج‌ها بالا برو، در میان مردم گم شو و درست در لحظه‌ای که دشمن انتظارش را ندارد، ظاهر شو. آزادی حرکت، قلب تپنده‌ی تجربه‌ی اساسینز کرید است.</p>
+        <div class="ability-list">
+          <div><span>01</span><b>پارکور و صعود</b><small>هر بام، هر برج و هر دیوار می‌تواند مسیر فرار باشد.</small></div>
+          <div><span>02</span><b>مخفی‌کاری اجتماعی</b><small>در جمعیت حل شو و توجه نگهبانان را منحرف کن.</small></div>
+          <div><span>03</span><b>نبرد تن‌به‌تن</b><small>زمان‌بندی، ضدحمله و استفاده‌ی دقیق از تیغه.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="creed section-pad" id="creed">
+      <div class="section-index reveal">03 <span> / THE CREED</span></div>
+      <div class="creed-heading reveal"><span class="eyebrow">THREE TENETS · ONE CODE</span><h2>سه قانون؛<br><em>یک عقیده</em></h2></div>
+      <div class="tenets">
+        <article class="tenet reveal"><span class="tenet-symbol">Ⅰ</span><div><small>THE FIRST TENET</small><h3>به بی‌گناهان آسیب نرسان</h3><p>تیغه‌ی اساسین برای هدفی مشخص است. بی‌گناهان نباید بهای نبردی را بپردازند که انتخابش نکرده‌اند.</p></div></article>
+        <article class="tenet reveal"><span class="tenet-symbol">Ⅱ</span><div><small>THE SECOND TENET</small><h3>خودت را در معرض دید قرار نده</h3><p>پنهان‌ماندن فقط یک مهارت نیست؛ بخشی از مسئولیت توست. توجه بی‌جا می‌تواند مأموریت را نابود کند.</p></div></article>
+        <article class="tenet reveal"><span class="tenet-symbol">Ⅲ</span><div><small>THE THIRD TENET</small><h3>برادری را به خطر نینداز</h3><p>هیچ مأموریتی ارزش نابودی محفل را ندارد. اعتماد و وفاداری، ستون‌های مسیر اساسین هستند.</p></div></article>
+      </div>
+    </section>
+
+    <section class="eagle-section">
+      <img src="eagle.png" alt="عقاب؛ نماد آزادی و نگاه از فراز شهر" class="eagle-image">
+      <div class="eagle-overlay"></div>
+      <div class="eagle-copy reveal"><span class="eyebrow">REQUIESCAT IN PACE</span><h2>از فراز شهر،<br><em>همه‌چیز دیده می‌شود.</em></h2><p>گاهی برای فهمیدن مسیر، باید از جهان فاصله گرفت.</p></div>
+    </section>
+
+    <section class="legacy section-pad" id="legacy">
+      <div class="section-head reveal"><div><div class="section-index">04 <span> / THE LEGACY</span></div><span class="eyebrow">A NEW WAY TO PLAY</span><h2>آغازی برای <em>یک میراث</em></h2></div><p>نسخه‌ی نخست، پایه‌های مجموعه‌ای را بنا کرد که مخفی‌کاری، پارکور، تاریخ و روایت رازآلود را به هم پیوند زد.</p></div>
+      <div class="legacy-grid">
+        <div class="legacy-image reveal"><img src="leap.png" alt="پرش ایمان آلتایر"><span>THE LEAP OF FAITH</span></div>
+        <div class="legacy-copy reveal"><p>Assassin’s Creed در سال ۲۰۰۷ منتشر شد و بازیکن را به تجربه‌ای متفاوت دعوت کرد: بازسازی تاریخیِ جهان، حرکت آزاد در شهرها و روایت دوگانه‌ای که گذشته و آینده را به هم متصل می‌کند.</p><p>در کنار آلتایر، بازیکن با دزموند مایلز نیز آشنا می‌شود؛ مردی در زمان معاصر که از طریق دستگاهی به نام انیموس، خاطرات ژنتیکی اجدادش را تجربه می‌کند. این ساختار، داستان بازی را از یک ماجرای تاریخی ساده فراتر می‌برد و پرسش‌هایی درباره‌ی حافظه، اختیار و حقیقت مطرح می‌کند.</p><div class="legacy-facts"><div><b>2007</b><span>سال انتشار</span></div><div><b>UBISOFT</b><span>سازنده و ناشر</span></div><div><b>AC I</b><span>نقطه‌ی آغاز مجموعه</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="finale">
+      <div class="finale-mark">A</div>
+      <span class="eyebrow">WE WORK IN THE DARK TO SERVE THE LIGHT</span>
+      <h2>افسانه هنوز<br><em>زنده است.</em></h2>
+      <a href="#home" class="primary-btn">بازگشت به آغاز <b>↑</b></a>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">ASSASSIN'S <b>CREED</b></a><span>© کلیه حقوق این سایت متعلق به تیم برنامه نویسی DinoWeb می‌باشد.</span><a href="#home" class="back-top">بازگشت به بالا ↑</a></footer>
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="progress" id="progress"></div>
+</body>
+</html>
